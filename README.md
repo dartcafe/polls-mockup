@@ -8,6 +8,10 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 - Use the bar at the top to switch the view, the situation, the type of poll, the language, the device and the colours.
 - The column "Why this way" explains the ideas behind each page.
 
+## Feedback
+
+Please tell us what you think, either [on GitHub](https://github.com/nextcloud/polls/discussions/5286) or [in the Nextcloud forum](https://help.nextcloud.com/t/polls-ux-redesign-mockup/253979).
+
 ## Languages
 
 English is the default. Direct links: [Deutsch](https://dartcafe.github.io/polls-mockup/?lang=de) · [Suomi](https://dartcafe.github.io/polls-mockup/?lang=fi) · [العربية](https://dartcafe.github.io/polls-mockup/?lang=ar)
