@@ -18,6 +18,7 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 - Owners can close, reopen and download right in the overview. The menu for voting only appears where they vote.
 - The tabs for owners stay in the same place at the top.
 - Owners have no notification button here any more. They choose their notifications in the activity settings.
+- A hint below the description appears as soon as the text is so long that participants only see the beginning.
 - Several public links per poll, each with its own name, email setting and QR code.
 - Owners no longer choose between list and table for everyone. Each person decides for themselves.
 - The settings list the possible answers: Yes (always included), Maybe and No.
