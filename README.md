@@ -12,7 +12,7 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 
 ## What changed in version 2
 
-- The status bar at the bottom is coloured: blue while answers are missing, green when everything is answered.
+- The status bar at the bottom is coloured: blue while answers are missing, green with a large check mark when everything is answered.
 - "Show votes" makes clear that the result bar can be opened.
 - Everyone gets the same three-dot menu. The name of external participants only holds personal actions.
 - Owners can close, reopen and download right in the overview. The menu for voting only appears where they vote.
