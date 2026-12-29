@@ -17,6 +17,7 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 - Everyone gets the same three-dot menu. The name of external participants only holds personal actions.
 - Owners can close, reopen and download right in the overview. The menu for voting only appears where they vote.
 - The settings list the possible answers: Yes (always included), Maybe and No.
+- Table view: open it from the three-dot menu. Your own row is at the top with all answers as buttons, names and options stay in place while scrolling. Direct link: `?view=pi&type=date&show=table`
 - New samples: polls with one date or one text option only, without sorting and progress.
 - Long names in the list of participants are no longer squeezed.
 - Calendar for date polls (open "When shall we hold the summer party?"):
