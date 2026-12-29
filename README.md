@@ -6,7 +6,7 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 
 - This is a design draft, not a finished app. It does not store or transmit anything, and all names are made up.
 - Use the bar at the top to switch the view, the situation, the language, the device and the colours.
-- Open another sample poll (places, dates, or one option only) in the navigation on the left. External participants have no navigation, so they get a "Poll" switch in the bar at the top.
+- Open another sample poll (places, dates, or one date or text option only) in the navigation on the left. External participants have no navigation, so they get a "Poll" switch in the bar at the top.
 - The column "Why this way" explains the ideas behind each page.
 - "Version" switches between the current draft (2) and the first one (1). The view and the situation stay the same.
 
@@ -17,7 +17,7 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 - Everyone gets the same three-dot menu. The name of external participants only holds personal actions.
 - Owners can close, reopen and download right in the overview. The menu for voting only appears where they vote.
 - The settings list the possible answers: Yes (always included), Maybe and No.
-- New sample: a poll with one option only, without sorting and progress.
+- New samples: polls with one date or one text option only, without sorting and progress.
 - Long names in the list of participants are no longer squeezed.
 - Calendar for date polls (open "When shall we hold the summer party?"):
   - Internal participants can accept all free dates with one click and show the options in their own calendar.
