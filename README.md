@@ -7,6 +7,16 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 - This is a design draft, not a finished app. It does not store or transmit anything, and all names are made up.
 - Use the bar at the top to switch the view, the situation, the type of poll, the language, the device and the colours.
 - The column "Why this way" explains the ideas behind each page.
+- "Version" switches between the current draft (2) and the first one (1). The view and the situation stay the same.
+
+## What changed in version 2
+
+- The status bar at the bottom is coloured: blue while answers are missing, green when everything is answered.
+- "Show votes" makes clear that the result bar can be opened.
+- Everyone gets the same three-dot menu. The name of external participants only holds personal actions.
+- Owners can close, reopen and download right in the overview. The menu for voting only appears where they vote.
+- The settings list the possible answers: Yes (always included), Maybe and No.
+- Long names in the list of participants are no longer squeezed.
 
 ## Feedback
 
