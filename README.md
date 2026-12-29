@@ -20,7 +20,7 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 - New samples: polls with one date or one text option only, without sorting and progress.
 - Long names in the list of participants are no longer squeezed.
 - Calendar for date polls (open "When shall we hold the summer party?"):
-  - Internal participants can accept all free dates with one click and show the options in their own calendar.
+  - A small "Calendar" menu next to the sorting lets internal participants accept all free dates with one click and show the options in their own calendar.
   - After the decision, internal participants add the event to one of their calendars, external participants download a calendar file.
   - Owners can create the event and invite everyone, or send the result by email.
 
