@@ -17,6 +17,10 @@ A clickable draft for a redesign of the [Nextcloud Polls](https://github.com/nex
 - Owners can close, reopen and download right in the overview. The menu for voting only appears where they vote.
 - The settings list the possible answers: Yes (always included), Maybe and No.
 - Long names in the list of participants are no longer squeezed.
+- Calendar for date polls (choose the poll type "Date"):
+  - Internal participants can accept all free dates with one click and show the options in their own calendar.
+  - After the decision, internal participants add the event to one of their calendars, external participants download a calendar file.
+  - Owners can create the event and invite everyone, or send the result by email.
 
 ## Feedback
 
